@@ -13,7 +13,7 @@ description: >-
   Ghostty, libghostty, platform design.
 ---
 
-# Hashimoto Building Block Economy
+# Hashimoto Building Block Economy⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​‌​‍‌‌‌​‌​​‌‍‌‌‌‌‌‌‌‌‍‌‌​‌​‌‌​‍‌​‌‌​​‌​‍‌​‌‌‌‌‌​‍‌​‌​‌​‌​‍‌‌​‌‌​‌​‍​​​​‌‌​​‍​‌​‌‌‌​​⁠‍⁠
 
 A useful recent example made the pattern obvious: Ghostty’s first-party app
 grew steadily, but libghostty reached much larger downstream usage once others
