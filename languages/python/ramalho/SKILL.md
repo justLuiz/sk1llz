@@ -4,7 +4,7 @@ description: "Design Python objects that cooperate with the interpreter through 
 tags: protocols, dataclasses, descriptors, slots, weakref, memoryview, typing, data-model
 ---
 
-# Ramalho: Cooperate With the Interpreter⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​‌​‌​‌‍‌​​​‌​​‌‍‌​‌​‌‌‌​‍​​‌​​‌​‌‍​​​​‌​​‌‍‌‌​​‌​​‌⁠‍⁠
+# Ramalho: Cooperate With the Interpreter
 
 Ramalho-style Python starts from this question: what protocol is this object promising to the interpreter, not what methods can I bolt onto a class. The win is getting built-ins, operators, pattern matching, and type checkers to do the work once the object advertises the right hooks.
 
@@ -97,3 +97,7 @@ Before touching binary formats, ask:
 ## Done Right
 
 A Ramalho-style refactor usually deletes code. The goal is not cleverness; it is getting the interpreter, built-ins, and typing tools to cooperate because the object advertises the right protocol and nothing more.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

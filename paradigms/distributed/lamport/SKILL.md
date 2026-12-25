@@ -4,7 +4,7 @@ description: "Formalize, model-check, and de-risk distributed protocols the Lamp
 tags: paxos, tla+, pluscal, tlc, tlaps, consensus, quorum-systems, refinement-mapping, logical-clocks, leases, reconfiguration, byzantine
 ---
 
-# Lamport Formal Distributed⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌‌‌​‌‌‌‍​‌‌‌‌‌‌​‍‌‌‌​‌​‌​‍‌‌‌‌‌‌​‌‍​​​​‌​‌‌‍​‌‌‌​‌​​⁠‍⁠
+# Lamport Formal Distributed
 
 This skill is for tasks where informal reasoning is the bug. Use it when the work hinges on invariants, quorum math, reconfiguration, lease safety, or proving that an optimization still implements the original protocol.
 
@@ -107,3 +107,7 @@ Before doing anything, ask yourself:
 - Prefer statements of the form `safe if`, `live when`, `breaks if`.
 - If proposing an optimization, state what abstract action it refines.
 - If reviewing an implementation, ask for the missing spec boundary: stable storage, leader election, state transfer, lease expiry, or membership change.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

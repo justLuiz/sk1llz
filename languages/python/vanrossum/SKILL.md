@@ -4,7 +4,7 @@ description: "Design and review Python the way Guido-style library maintainers d
 tags: python, pythonic, van-rossum, api-design, dataclass, slots, caching, encoding, inheritance
 ---
 
-# Guido van Rossum Style: Semantics First⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌​​​‌‌‌‍‌​​‌​​​‌‍​‌​‌​‌​‌‍​​​‌‌‌‌​‍​​​​‌​​‌‍‌‌‌​​​‌‌⁠‍⁠
+# Guido van Rossum Style: Semantics First
 
 Guido-style Python is not "shorter code" or "more magic". It is code that keeps tracebacks useful, leaves room for API evolution, and refuses optimizations that quietly change semantics.
 
@@ -94,3 +94,7 @@ Guido-style Python is not "shorter code" or "more magic". It is code that keeps 
 - If you need constructor clarity but cannot afford pattern-matching breakage, keep only truly optional fields keyword-only and leave structural fields positional.
 - If you need hashing but one field is mutable or expensive, keep equality on that field and exclude it from hashing rather than pretending the whole object is safely immutable.
 - If recursion expresses the algorithm best but depth is unbounded, keep the recursive helper for the small case and expose an iterative driver for real workloads.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

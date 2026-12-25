@@ -4,7 +4,7 @@ description: "Protocol-first guidance for advanced Python in David Beazley's sty
 tags: generators, coroutines, descriptors, metaclasses, inspect, cpython, concurrency, streaming
 ---
 
-# Beazley Deep Python⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​​​‌​‌‍​‌‌‌​‌‌‌‍​​​‌​​‌‌‍​‌‌‌​‌​​‍​​​​‌​​‌‍​‌​‌‌​‌‌⁠‍⁠
+# Beazley Deep Python
 
 Write advanced Python by reasoning from the protocol outward, not from syntax inward. The question is not "can Python do this?" but "which protocol am I binding myself to, and what does that force on shutdown, debugging, introspection, and performance?"
 
@@ -88,3 +88,7 @@ Write advanced Python by reasoning from the protocol outward, not from syntax in
 - Need ergonomic constructors around dynamic fields: generate code before reaching for a metaclass with heavy runtime enforcement.
 - Need CPU parallelism on stock CPython: use processes or native code that releases the GIL.
 - Need I/O overlap: threads or async are both viable; benchmark with mixed CPU and I/O load if latency matters.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

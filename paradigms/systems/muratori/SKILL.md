@@ -15,7 +15,7 @@ tags: performance, profiling, cache, false-sharing, optimization, low-level, sys
 
 Use this skill only when the bottleneck is plausibly CPU or memory-system behavior. If the problem is network latency, I/O waits, allocator churn outside the hot path, or API shape, use a different skill.
 
-# Muratori Performance-Aware⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌​​‌​​‍​‌‌‌​‌‌​‍‌​​​​‌​​‍​‌​‌​​‌‌‍​​​​‌​​‌‍‌‌​​‌​​‌⁠‍⁠
+# Muratori Performance-Aware
 
 This skill is intentionally self-contained. Do not go hunting for generic profiling or clean-code guidance first; the value here is fast triage on the failure modes people usually learn only after months of counter work.
 
@@ -166,3 +166,7 @@ If you cannot answer both with measurements, you are not optimizing yet.
 - Verify that the new layout did not regress locality for the next stage of the pipeline.
 - Confirm that the change still wins when the dataset size crosses cache boundaries.
 - Keep the simplest version that still wins. The Muratori lesson is not "write gnarly code." It is "remove waste, then align the remaining work with the machine that actually runs it."
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

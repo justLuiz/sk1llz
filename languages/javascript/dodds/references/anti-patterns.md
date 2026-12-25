@@ -1,4 +1,4 @@
-# React Testing Library Anti-Patterns (with severity)⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​‌‌​‌‌‌‍​​​‌​​​‌‍‌​‌​‌​‌​‍‌‌‌‌‌‌​‌‍​​​​‌​‌​‍​​​​​‌‌‌⁠‍⁠
+# React Testing Library Anti-Patterns (with severity)
 
 The 14 patterns below are the ones Kent Dodds repeatedly calls out. Each lists
 the *seductive reason* people write it, the *concrete consequence*, and the
@@ -276,3 +276,7 @@ ships them; everyone else should install them. Rules to enable as **error**:
 `testing-library/prefer-find-by`, `testing-library/no-wait-for-multiple-assertions`,
 `testing-library/no-wait-for-side-effects`, `jest-dom/prefer-in-document`,
 `jest-dom/prefer-to-have-text-content`.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

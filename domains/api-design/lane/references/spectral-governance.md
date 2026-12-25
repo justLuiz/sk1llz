@@ -1,4 +1,4 @@
-# Spectral Governance Strategy — Lane Style⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​‌‌‌‌‌‌‍‌‌‌‌‌​‌​‍‌‌​‌‌‌‌‌‍​​​​​​​​‍​​​​‌​‌​‍‌​‌‌​​​​⁠‍⁠
+# Spectral Governance Strategy — Lane Style
 
 This reference covers the expert-level Spectral governance approach Lane developed
 across Bloomberg, Postman, and enterprise clients. Load when **setting up or
@@ -126,3 +126,7 @@ Lane's approach extends Spectral to non-OpenAPI artifacts:
 - **Custom lifecycle schemas** — lint deployment manifests, pricing pages, etc.
 
 The linting engine is just a tool; the policies transcend any single spec format.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

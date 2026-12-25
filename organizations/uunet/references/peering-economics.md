@@ -1,4 +1,4 @@
-# Peering Economics — Deep Reference⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​​‌‌‌​‌‍‌‌‌​​​​‌‍‌‌​‌​​‌‌‍​​​‌‌​‌‌‍​​​​‌​‌​‍‌​​​​‌​​⁠‍⁠
+# Peering Economics — Deep Reference
 
 Load this file ONLY when entering a peering negotiation, planning a depeering, sizing a new POP, or analyzing inter-carrier traffic flows.
 
@@ -73,3 +73,7 @@ At an IXP (DE-CIX, AMS-IX, LINX, Equinix Ashburn, etc.) you can peer two ways:
 - **Route-server (multilateral)**: one BGP session with the IXP's route server, which redistributes everyone's prefixes to everyone else. Convenient for small networks. **Tier-1s do not peer via route-servers** because they need to enforce per-peer policy.
 
 Use both: route-server for the long tail of small peers, bilateral for the few big ones that actually carry your customer traffic.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

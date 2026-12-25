@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
+# Modified from https://github.com/copyleftdev/sk1llz (Apache-2.0). The git history shows the changes.
 import os
 import json
+import re
 import yaml
 import sys
 from pathlib import Path
@@ -10,6 +12,7 @@ ROOT_DIR = Path(__file__).parent.parent.parent
 SKILLS_JSON_PATH = ROOT_DIR / "skills.json"
 SKILL_ROOTS = ["languages", "domains", "paradigms", "organizations", "specialists"]
 REQUIRED_FIELDS = ["name", "description"]
+ZERO_WIDTH = re.compile("[\u200b-\u200f\u2060-\u2064\ufeff]")
 
 def parse_frontmatter(content):
     if not content.startswith("---"):
@@ -57,6 +60,10 @@ def validate_skill_file(file_path):
         issues.append(f"Error reading file: {e}")
         
     return issues, frontmatter
+
+def find_zero_width_lines(file_path):
+    with open(file_path, "r", encoding="utf-8") as f:
+        return [n for n, line in enumerate(f, 1) if ZERO_WIDTH.search(line)]
 
 def main():
     print(f"Validating skills in {ROOT_DIR}...")
@@ -121,6 +128,13 @@ def main():
                 print(f"  - {path}")
             errors += 1
     
+    # 4. No hidden characters in any Markdown file
+    for md_path in sorted(ROOT_DIR.rglob("*.md")):
+        lines = find_zero_width_lines(md_path)
+        if lines:
+            print(f"\n[FAIL] {md_path.relative_to(ROOT_DIR)}: zero-width characters in line {lines[0]}")
+            errors += 1
+
     print(f"\nScanned {skills_found} skills.")
     
     if errors > 0:

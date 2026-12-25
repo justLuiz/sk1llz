@@ -1,4 +1,4 @@
-# Regex: NFA vs. Backtracking — Expert Decision Guide⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌‌​​​​‌‍​​‌​‌​‌​‍​‌​​​‌‌‌‍​‌​‌‌​‌‌‍​​​​‌​​‌‍‌‌​​​‌​‌⁠‍⁠
+# Regex: NFA vs. Backtracking — Expert Decision Guide
 
 Load this file when: writing regex that will see untrusted input, debugging a regex that "hangs", or choosing between stdlib regex and a DFA engine.
 
@@ -74,3 +74,7 @@ The "obvious" objection is that backtrackers naturally track `$1`, `$2`, … whi
 - Cox, R. (2007). *Regular Expression Matching Can Be Simple And Fast*. https://swtch.com/~rsc/regexp/regexp1.html
 - Cox, R. (2009). *Regular Expression Matching: the Virtual Machine Approach*. https://swtch.com/~rsc/regexp/regexp2.html
 - Cox, R. (2010). *Regular Expression Matching in the Wild*. https://swtch.com/~rsc/regexp/regexp3.html
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

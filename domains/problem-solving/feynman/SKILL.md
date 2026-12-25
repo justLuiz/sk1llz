@@ -3,7 +3,7 @@ name: feynman-first-principles
 description: "Stress-test explanations, estimates, fixes, and designs by rebuilding them from primitives, operating envelopes, and falsification probes instead of trusting polished stories. Use when a bug survives normal debugging, when experts disagree on basics, when a system is outside its validated regime, when you need a model you can hand-simulate, or when a \"simple explanation\" feels suspiciously smooth. Triggers: \"first principles\", \"rederive\", \"what actually causes this\", \"reason from scratch\", \"sanity check\", \"back of envelope\", \"falsify this\", \"simple example\", \"explain why this works\", \"I don't really understand this\"."
 ---
 
-# Feynman First-Principles⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​​​‌‌‌​‍​‌‌​​‌​‌‍‌‌‌​​‌‌‌‍​‌​‌​‌​‌‍​​​​‌​‌​‍​‌​​​‌‌‌⁠‍⁠
+# Feynman First-Principles
 
 First-principles work is not default reasoning. It is expensive, and in mature
 domains it can destroy compressed incident-history that already lives inside
@@ -186,3 +186,7 @@ When using this skill, produce:
 - the single measurement or experiment that would disconfirm it.
 
 If you cannot provide those five items, say you do not yet understand it.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

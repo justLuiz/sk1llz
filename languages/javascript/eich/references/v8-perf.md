@@ -1,4 +1,4 @@
-# V8 Performance Reference⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​‌​​‌‌​‍​‌‌​​‌​‌‍‌​‌‌​‌​​‍‌​​‌​​​​‍​​​​‌​​‌‍‌‌‌​​‌‌‌⁠‍⁠
+# V8 Performance Reference
 
 Load only when optimizing a hot path or diagnosing deopt/IC trace output.
 
@@ -142,3 +142,7 @@ function render(n) {
 ```
 
 The `switch` is cheap; the IC cliff inside a generic `render` is not.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

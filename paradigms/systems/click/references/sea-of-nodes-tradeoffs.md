@@ -1,4 +1,4 @@
-# Sea of Nodes — Trade-offs They Don't Teach in Class⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​​‌‌​‌‌‍​‌‌​‌​‌‌‍‌​​​‌‌​​‍‌‌‌‌‌‌‌​‍​​​​‌​‌​‍‌​‌​‌​​​⁠‍⁠
+# Sea of Nodes — Trade-offs They Don't Teach in Class
 
 Load this file ONLY when deciding between Sea of Nodes and CFG IR, designing
 a new compiler's middle end, or debugging a SoN implementation (IGVN
@@ -197,3 +197,7 @@ nightmare by: (1) using SSA on a CFG, (2) running a worklist-driven
 iterative GVN pass, (3) hash-consing expressions in a side table, (4) doing
 peephole inside the worklist. You lose the "DCE is free" property but gain
 debuggability and compile speed.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

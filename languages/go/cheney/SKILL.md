@@ -4,7 +4,7 @@ description: "Pragmatic Go API and code design in Dave Cheney's style: shrink pu
 tags: go, api-design, errors, interfaces, logging, concurrency, testing, performance
 ---
 
-# Cheney Practical Go⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​‌‌​‌​‍​​​‌‌​​​‍​​‌‌​‌‌‌‍‌​​​‌​‌‌‍​​​​‌​​‌‍​‌​​‌‌​​⁠‍⁠
+# Cheney Practical Go
 
 This is a philosophy/process skill, not a Go tutorial. Apply it at package and API boundaries, where small mistakes turn into permanent maintenance cost.
 
@@ -91,3 +91,7 @@ This is a philosophy/process skill, not a Go tutorial. Apply it at package and A
 - Errors are either handled once or returned with context, never both.
 - Every goroutine has an owner, shutdown trigger, and wait story.
 - Performance claims are backed by measurement, not aphorisms.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

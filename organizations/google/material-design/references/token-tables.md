@@ -1,4 +1,4 @@
-# M3 Token Tables (current spec)⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌​‌​‌​‌‍​‌​‌‌​‌​‍‌‌​‌​​‌‌‍‌​‌‌‌​‌‌‍​​​​‌​‌​‍‌‌​‌​‌​‌⁠‍⁠
+# M3 Token Tables (current spec)
 
 Load this file only when: implementing the full token system in CSS/Compose, building a design-token export, or auditing an existing token file for spec drift.
 
@@ -166,3 +166,7 @@ MaterialTheme.typography.bodyLarge                // 16sp / 400
 ```
 
 `Surface(tonalElevation = X.dp)` is the *correct* M3 way to apply tonal elevation in Compose — it does the surface-tint blending under the hood and respects dynamic color. Don't `Modifier.background(surfaceTint.copy(alpha = elevationAlpha))` by hand.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -11,7 +11,7 @@ description: >
   API product, 3rd-party API, machine-readable metadata.
 ---
 
-# Lane API Evangelist⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​​‌‌​‌​‍‌​‌​​‌​​‍​​​‌‌​​​‍​​​​​‌‌‌‍​​​​‌​​​‍‌‌‌‌​‌​‌⁠‍⁠
+# Lane API Evangelist
 
 Kin Lane's useful contribution is not "use OpenAPI." It is that API work is
 half contract design and half political inventory management. The spec is only
@@ -195,3 +195,7 @@ new; map what you have."
 | A vendor has docs but no contract | Generate a draft OpenAPI, then test consumer-critical flows against reality |
 | Multiple versions are mixed in one contract | Split the artifacts before discussing breaking changes |
 | Deprecation timing is disputed | Pull usage by API key for at least 30 days and decide with business stakeholders, not only engineering |
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

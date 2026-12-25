@@ -1,4 +1,4 @@
-# Hettinger Patterns — Code Reference⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌‌​​​‌​‍​​​​‌​​​‍‌‌​​​​​‌‍​‌‌​​‌‌​‍​​​​‌​‌​‍​​‌​‌​​‌⁠‍⁠
+# Hettinger Patterns — Code Reference
 
 Load this file when you need specific before/after code transformations.
 
@@ -154,3 +154,7 @@ class MoveableShape(Shape, Moveable):
 ms = MoveableShape(color='red', x=5, y=10)
 ms.draw()  # "Drawing in red" then "At (5, 10)"
 ```
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

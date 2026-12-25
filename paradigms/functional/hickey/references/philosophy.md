@@ -1,4 +1,4 @@
-# Rich Hickey Philosophy⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍​‌​‌‌​‌​‍‌‌‌​‌‌​‌‍​‌‌‌​​​​‍‌​‌‌‌‌‌​‍​​​​‌​‌​‍‌‌​‌‌‌‌‌⁠‍⁠
+# Rich Hickey Philosophy
 
 ## Simple Made Easy
 
@@ -187,3 +187,7 @@ Arbitrary dispatch:
 > "Information is simple. Don't ruin it."
 
 > "Simplicity is the ultimate sophistication." (quoting da Vinci)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

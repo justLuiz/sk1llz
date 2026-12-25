@@ -1,4 +1,4 @@
-# JavaScript Masters⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍​‌​‌​‌​​‍‌‌‌​​‌​​‍‌​‌​​‌​​‍‌​​​‌​​‌‍​​​​‌​‌​‍‌‌​​‌‌‌‌⁠‍⁠
+# JavaScript Masters
 
 > "Any application that can be written in JavaScript, will eventually be written in JavaScript." — Atwood's Law
 
@@ -66,3 +66,7 @@ ES2017+    → async/await, optional chaining, nullish coalescing
 - [ECMAScript Specification](https://tc39.es/ecma262/)
 - [JavaScript Weekly](https://javascriptweekly.com/)
 - [TC39 Proposals](https://github.com/tc39/proposals)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

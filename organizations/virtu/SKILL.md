@@ -4,7 +4,7 @@ description: "Design or review equity execution systems in the style of Virtu/IT
 tags: market-microstructure, smart-order-routing, execution, dark-liquidity, tca, adverse-selection, queue-position, hft
 ---
 
-# Virtu Market Microstructure⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​​‌​​‌‍‌‌​‌‌​​‌‍‌​‌​​​‌‌‍​​​​‌‌​​‍​​​​‌​​‌‍‌‌‌​‌​​‌⁠‍⁠
+# Virtu Market Microstructure
 
 This skill is for building or reviewing fragmented-market execution logic, not for teaching basic market structure. Keep it self-contained; do not waste context on generic primers unless the user explicitly asks for pedagogy.
 
@@ -131,3 +131,7 @@ When you implement or review code in this style, produce:
 - the toxicity and instability signals,
 - the fallback when block logic fails,
 - and the TCA fields needed to prove the design works.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -4,7 +4,7 @@ description: "Design or review trading systems in a Jane Street style: atomic ri
 tags: ocaml, trading, market-making, exchange, latency, determinism, replay, risk, queueing, concurrency
 ---
 
-# Jane Street Functional Trading⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌‌‌‌‌​‍​​‌‌​‌‌‌‍‌‌‌‌‌‌​​‍‌​‌‌​​‌‌‍​​​​‌​‌​‍​‌‌‌‌‌​​⁠‍⁠
+# Jane Street Functional Trading
 
 This skill is for systems where a few microseconds of slop changes quotes, queue position, or risk exposure.
 
@@ -123,3 +123,7 @@ When you use this skill, produce:
 - The coordination strategy and why its semantics fit the workload.
 - The measurement plan, including which tail event counts as economically bad.
 - The exact place where you intentionally spend low-level complexity, and why it is quarantined there.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

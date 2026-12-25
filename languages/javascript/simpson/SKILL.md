@@ -3,7 +3,7 @@ name: simpson-you-dont-know-js
 description: "Deep JavaScript semantics in the style of Kyle Simpson. Use when debugging or refactoring bugs involving `this`, scope, closures, prototypes, `class`/`super`, coercion, promises, microtasks, sparse arrays, or host-vs-language confusion. Triggers: \"why does JS do this\", \"lost this\", \"closure bug\", \"prototype chain\", \"safe ==\", \"async ordering\", \"microtask\", \"class field\", \"super\", \"holey array\"."
 ---
 
-# Kyle Simpson: Mechanics First⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​​‌‌‌‌​‍​​​​​​​‌‍‌‌​​​​‌‌‍‌‌​‌​‌​‌‍​​​​‌​​‌‍‌‌​​‌‌‌‌⁠‍⁠
+# Kyle Simpson: Mechanics First
 
 JavaScript is rarely "weird" at random. Most failures reduce to one of six systems: lexical scope, call-site binding, prototype lookup, coercion, job-queue scheduling, or host-environment behavior. Do not patch symptoms until you can name the system.
 
@@ -83,3 +83,7 @@ JavaScript is rarely "weird" at random. Most failures reduce to one of six syste
 - Replace host APIs with tiny stand-ins. If the bug disappears, you were debugging the host, not the language.
 - Turn hidden work into explicit work: normalize values before compare, pass the receiver explicitly, materialize the queue boundary, or swap object-as-map code for `Map`.
 - If you still cannot explain the behavior in one sentence, the code is not understood yet and should not be generalized.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

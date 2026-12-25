@@ -7,7 +7,7 @@ Use this for language and public-surface decisions, not syntax cleanup.
 
 This skill is intentionally self-contained. Do not load compiler-internals material unless the task has turned into checker/runtime implementation debugging.
 
-## Operating Stance⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌​​‌​​​‍​‌​‌​‌‌‌‍‌​​‌‌‌‌​‍​​‌‌​​​‌‍​​​​‌​‌​‍​​​​​‌‌​⁠‍⁠
+## Operating Stance
 
 Hejlsberg-style design is not "maximize purity". It is "maximize successful upgrades".
 
@@ -135,3 +135,7 @@ Stop and switch approaches if:
 - the task is checker implementation or CLR dispatch internals rather than surface design,
 - the right answer is purely product-policy or naming with no type/versioning consequences,
 - the design requires runtime semantics that TypeScript would have to invent rather than describe.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

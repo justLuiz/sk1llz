@@ -1,4 +1,4 @@
-# Butler Lampson: Philosophy & Mental Models⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍​​‌​​‌​​‍‌‌​​‌​​​‍​‌‌​‌‌​‌‍​​​‌‌​‌‌‍​​​​‌​​‌‍‌‌​‌‌‌‌​⁠‍⁠
+# Butler Lampson: Philosophy & Mental Models
 
 ## The Architect's Architect
 
@@ -205,3 +205,7 @@ Before finalizing a design, ask:
 5. Will this interface still work in 10 years?
 
 If any answer is unsatisfactory, reconsider the design.
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

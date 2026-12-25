@@ -1,4 +1,4 @@
-# The 12 Test Desiderata — Operational Detail⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​​‌​​‌​‍‌​‌​​‌‌‌‍‌‌​​​‌​​‍‌​​‌​​​‌‍​​​​‌​‌​‍​​‌​​‌‌​⁠‍⁠
+# The 12 Test Desiderata — Operational Detail
 
 Beck published these in 2019 because he realised the qualities of good tests he assumed everyone knew were not in *TDD By Example*. They are **not a checklist** — they are 12 axes you trade against each other. Every test gives up some properties to maximise others. The skill is choosing the trade deliberately.
 
@@ -72,3 +72,7 @@ Beck's framing: a "kind of test" is just a point in this space — a deliberate 
 2. Which 3 is it deliberately sacrificing?
 3. Is the sacrifice paid for? If you're losing Specific and not gaining anything, the test is just bad.
 4. If a teammate refactors the internals tomorrow without changing behavior, will this test fail? If yes, you have a structure-sensitivity bug — fix it now or accept you'll throw the test out next week.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

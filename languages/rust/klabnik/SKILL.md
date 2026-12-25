@@ -4,7 +4,7 @@ description: Write Rust code in the style of Steve Klabnik, author of "The Rust 
 tags: documentation, learning, idioms, traits, generics, error-handling, cargo, crates, beginner-friendly, practical
 ---
 
-# Steve Klabnik Style Guide⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍‌​​​​​‌​‍​​​‌​‌‌‌‍‌​‌‌‌​‌​‍‌​‌‌‌​​‌‍​​​​‌​‌​‍​‌‌‌​‌‌​⁠‍⁠
+# Steve Klabnik Style Guide
 
 ## Overview
 
@@ -295,3 +295,6 @@ Klabnik writes code by asking:
 4. **Build complexity gradually**
 5. **Always provide working code**
 
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

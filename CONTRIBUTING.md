@@ -1,4 +1,4 @@
-# Contributing to $K1LLZ⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍‌‌‌​‌‌​​‍‌​‌​​​​‌‍​​‌​‌‌​​‍​​​​‌​‌​‍​​​​‌​‌​‍​​‌​‌‌​‌⁠‍⁠
+# Contributing to $K1LLZ
 
 Thank you for helping capture the wisdom of legendary software engineers.
 
@@ -25,6 +25,8 @@ languages/<lang>/<engineer-name>/
 ├── anti-patterns/     # Optional: What they advise against
 └── examples/          # Optional: Canonical code examples
 ```
+
+If you start from `meta/skill-template`, delete the last line of each file you copy. It says that the template comes from the original project, which isn't true for your skill.
 
 ### SKILL.md Format
 
@@ -117,3 +119,7 @@ For paradigms, domains, or other groupings:
 ## Questions?
 
 Open an issue if you're unsure whether an engineer fits or need guidance on the format.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

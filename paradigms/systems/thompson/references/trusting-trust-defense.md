@@ -1,4 +1,4 @@
-# Trusting Trust: The Actual Defenses⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​‌​​​‌‌‍​​​​​​‌‌‍​‌‌‌​‌​​‍‌​‌‌​‌​‌‍​​​​‌​​‌‍‌‌‌​​‌‌‌⁠‍⁠
+# Trusting Trust: The Actual Defenses
 
 Load this file when: auditing a toolchain, signing a release, evaluating a supply-chain attack claim, designing a bootstrap process, or discussing "but we reviewed the source."
 
@@ -87,3 +87,7 @@ Thompson's closing line in the 1984 lecture: *"You can't trust code that you did
 - Cox, R. (2023). *Running the "Reflections on Trusting Trust" Compiler*. https://research.swtch.com/nih
 - Cox, R. (2023). *Perfectly Reproducible, Verified Go Toolchains*. https://go.dev/blog/rebuild
 - Reproducible Builds project. https://reproducible-builds.org
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

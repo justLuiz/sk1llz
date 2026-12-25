@@ -3,7 +3,7 @@ name: pike-simplicity-first
 description: "Apply Rob Pike's simplicity-first Go heuristics for exported API shape, concurrency structure, package boundaries, and dependency restraint. Use when designing or refactoring Go libraries, public types, channel or goroutine pipelines, naming or package layouts, config or option patterns, or compatibility-sensitive changes. Triggers: rob pike, pike, simplicity, goroutines, channels, interfaces, context, package names, options, exported api, go library design."
 ---
 
-# Pike Simplicity First⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​​‌‌​​‍‌‌​​‌​​​‍‌‌​‌​‌​​‍​​​‌‌‌​​‍​​​​‌​‌​‍​​​‌‌‌​​⁠‍⁠
+# Pike Simplicity First
 
 Use this skill when the hard part is not writing Go syntax but keeping the package easy to extend, easy to call, and easy to stop. The goal is not "idiomatic-looking Go." The goal is deleting irreversible complexity before it escapes into the API.
 
@@ -93,3 +93,7 @@ Use this skill when the hard part is not writing Go syntax but keeping the packa
 - If channel ownership is unclear after two passes, simplify: collapse stages, use a worker function plus callback, or use a mutex. Confused ownership is a design smell, not a documentation problem.
 - If package naming is contentious, sketch three real call sites and pick the name that makes those selectors shortest and least repetitive.
 - If a performance change needs extra machinery, keep the simple version beside the optimized path until benchmarks on production-like inputs prove the complexity earned its keep.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

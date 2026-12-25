@@ -1,4 +1,4 @@
-# C++ Masters⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍​​​​​‌​‌‍​‌​‌‌​‌​‍​‌​‌‌‌​​‍‌​​‌‌‌​‌‍​​​​‌​​‌‍‌‌​​​​‌​⁠‍⁠
+# C++ Masters
 
 > "C++ is a language that has been designed to be as efficient as possible, to be as close to the hardware as possible, and to support abstraction without sacrificing efficiency." — Bjarne Stroustrup
 
@@ -63,3 +63,7 @@ Despite different emphases, these masters agree on:
 - [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) — Stroustrup & Sutter
 - [CppCon](https://www.youtube.com/user/CppCon) — Annual conference talks
 - [C++ Weekly](https://www.youtube.com/c/lefticus) — Jason Turner
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

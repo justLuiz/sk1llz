@@ -1,4 +1,4 @@
-# Modern C++ Replacements for Classic Loki Patterns⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​​​​​​‌‍​​​‌​​​​‍​​​‌​​‌‌‍‌​​​‌‌‌​‍​​​​‌​​​‍‌‌​​‌​‌​⁠‍⁠
+# Modern C++ Replacements for Classic Loki Patterns
 
 Load this file only when you are **writing or reviewing C++20/23 code** that translates a Loki-era pattern into modern syntax. Do not load it for high-level design questions — the design tradeoffs live in `SKILL.md`.
 
@@ -195,3 +195,7 @@ Alexandrescu's original `ScopeGuard` (2000) is obsolete in modern C++. Its uses 
 - **Ad-hoc cleanup:** use `gsl::finally([&]{ ... })` or write a five-line local class. Do not reach for Loki's `ScopeGuard`.
 
 The original `ScopeGuard` predates lambdas. The techniques it pioneered are now built into the language.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

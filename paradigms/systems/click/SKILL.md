@@ -3,7 +3,7 @@ name: click-jvm-optimization
 description: "Use for HotSpot JIT triage where C1/C2/Graal behavior, not generic Java code style, is the likely bottleneck. Applies when diagnosing deoptimization storms, code-cache saturation, tiered warmup cliffs, OSR pathologies, unstable inlining, or when deciding whether to use CompilerDirectives, CompileCommand, or source-shape changes. Keywords: click, hotspot, c1, c2, graal, deopt, osr, tiered, code cache, compiler directives, printcompilation, printinlining, logcompilation."
 ---
 
-# Click JVM Optimization⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​​‌‌‌​‍​​​​‌‌‌​‍​​‌‌​‌​​‍​‌‌​​‌‌‌‍​​​​‌​​‌‍​​​​‌‌‌‌⁠‍⁠
+# Click JVM Optimization
 
 This skill is for compiler economics and speculation failures. Do not use it for GC tuning, lock contention, allocator issues, socket stalls, or generic "speed up Java" work.
 
@@ -120,3 +120,7 @@ Forced directives are not omnipotent. Even an explicit `inline` directive is sti
 - Stop and switch to cache economics if multiple unrelated methods look fine individually but queues and sweeps stay unhealthy.
 - Stop and consider Graal if the dominant loss is flow-sensitive allocation elimination that C2 structurally does not do well.
 - Stop and revert if a change improves throughput but worsens recompile rate, queue depth, or p99. Click-style tuning treats those as real costs, not acceptable collateral.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

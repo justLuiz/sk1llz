@@ -4,7 +4,7 @@ description: "Write and review modern C++ in Herb Sutter's style: explicit failu
 tags: exceptions, noexcept, const, concurrency, move-semantics, pimpl, polymorphism, smart-pointers
 ---
 
-# Sutter Exceptional C++⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌​​​‌​‌‍​​‌​‌‌​​‍‌‌​‌‌‌​‌‍​‌‌‌​‌​‌‍​​​​‌​‌​‍​‌​‌‌​‌‌⁠‍⁠
+# Sutter Exceptional C++
 
 This skill is for code that must stay correct when construction, allocation, callbacks, or concurrency go wrong. It is not a generic C++ style guide.
 
@@ -108,3 +108,7 @@ Before finishing, verify:
 - Every lock scope excludes unknown code.
 
 If the code still relies on "callers will remember not to do that," it is not Sutter-grade yet.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -1,4 +1,4 @@
-# Butler Lampson: References⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍​‌‌‌‌​‌​‍​​​‌‌‌​‌‍‌‌​‌‌​​‌‍‌​​‌‌​​​‍​​​​‌​‌​‍​‌‌‌​​‌​⁠‍⁠
+# Butler Lampson: References
 
 ## Essential Papers
 
@@ -146,3 +146,7 @@ The "Hints for Computer System Design" paper has been cited thousands of times a
 - Countless production systems
 
 It remains relevant 40+ years after publication.
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -1,4 +1,4 @@
-# Werner Vogels: Philosophy & Mental Models⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍‌‌‌​‌‌​​‍​​​‌​​‌​‍‌‌​​‌​‌​‍​​‌​‌​‌​‍​​​​‌​‌​‍​‌​‌‌‌​​⁠‍⁠
+# Werner Vogels: Philosophy & Mental Models
 
 ## The Pragmatic Distributed Systems Engineer
 
@@ -190,3 +190,7 @@ Before shipping a service, ask:
 5. How does this help customers?
 
 If you can't answer these confidently, you're not ready.
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

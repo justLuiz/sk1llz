@@ -1,4 +1,4 @@
-# Undefined Behavior & Strict Aliasing — the deep file⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​‌​‌​​‌‍​‌‌​‌‌​‌‍‌​‌‌‌‌​​‍​​‌‌‌‌​‌‍​​​​‌​​‌‍‌​‌​​‌‌‌⁠‍⁠
+# Undefined Behavior & Strict Aliasing — the deep file
 
 Read this when: you're debugging a "works at -O0, breaks at -O2" bug, reviewing code for portability, or designing a parser/deserialiser that touches raw bytes.
 
@@ -155,3 +155,7 @@ In practice `uint8_t*` is safe to alias anything. `int8_t*` is *not* guaranteed 
 ```
 
 For CI: add `-fsanitize=undefined,address` builds. For release: consider `-fno-strict-aliasing` if your code has *any* legacy pointer-cast patterns you haven't fully audited. Linux chose this trade-off; you probably should too unless you measure a real speedup.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

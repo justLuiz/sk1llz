@@ -3,7 +3,7 @@ name: lattner-compiler-infrastructure
 description: "Expert guidance for LLVM, Clang, Swift, and MLIR compiler infrastructure in Chris Lattner's style: choosing IR boundaries, pass placement, legality strategy, diagnostics, and semantic traps. Use when building or reviewing frontends, dialects, passes, lowerings, canonicalization, dialect conversion, optimizer pipelines, or debug-info-sensitive transforms. Triggers: llvm, mlir, clang, pass manager, canonicalize, fold, dialect conversion, opaque pointers, gep, freeze, debugify."
 ---
 
-# Lattner Compiler Infrastructure⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​‌‌​​‌‍‌​​‌​​​​‍‌​‌​‌​‌​‍‌‌​​​​​‌‍​​​​‌​‌​‍​‌‌​‌‌​​⁠‍⁠
+# Lattner Compiler Infrastructure
 
 ## Load Only What You Need
 
@@ -116,3 +116,7 @@ If debug-info regressions appear after an IR transform, start with `opt -debugif
 - Passes declare invalidation honestly.
 - IR printing and diagnostics help you localize failure without depending on already-valid IR.
 - Removing debug info is rarer than fixing it.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

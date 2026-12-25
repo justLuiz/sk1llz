@@ -1,4 +1,4 @@
-# Backtest Frictions — Reference⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​​​​​​‌‍‌‌‌‌‌​‌​‍​​​​​​‌‌‍‌​​‌‌‌​​‍​​​​‌​​‌‍‌​‌‌​​‌​⁠‍⁠
+# Backtest Frictions — Reference
 
 **Read this before running any long-short factor backtest.** The gap
 between paper Sharpe and live Sharpe is dominated by the items in this
@@ -153,3 +153,7 @@ An "alpha" of 2% annualized that looks beautiful gross of costs is
 break-even-to-negative after realistic frictions in EM. This is why
 the capacity of a factor is not a single number — it is a function of
 the universe's liquidity.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

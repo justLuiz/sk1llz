@@ -1,4 +1,4 @@
-# Quality & Trust — NSR, Site Authority, Topical Geometry, Demotions⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌​‌​​‌‌‍​‌​‌‌‌​​‍​​‌​​‌‌‌‍‌​‌‌‌​​‌‍​​​​‌​‌​‍​​‌​​‌‌‌⁠‍⁠
+# Quality & Trust — NSR, Site Authority, Topical Geometry, Demotions
 
 Load this file before modifying site-level authority computations, topical scoring, or building a demotion system. Do not load for twiddler-only or click-only work.
 
@@ -157,3 +157,7 @@ A perfectly optimized page on a low-authority site cannot break through the ceil
 8. [ ] Site-level signals are composable from independently-debuggable inputs.
 9. [ ] Short and long content have distinct quality models.
 10. [ ] Freshness is detected semantically (content diff), not from metadata timestamps.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

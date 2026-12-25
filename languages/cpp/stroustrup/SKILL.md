@@ -3,7 +3,7 @@ name: stroustrup-cpp-style
 description: "Apply Stroustrup's 21st-century ISO C++ style: subset-of-superset design, tool-enforceable safety rules, semantic concepts, RAII ownership, and zero-overhead interface choices. Use when designing or repairing modern C++17/20/23 APIs, signatures, templates, move/noexcept behavior, raw-pointer migrations, virtual-base contracts, or C/ABI boundaries. Triggers: RAII, rule of zero, owner<T*>, not_null, span, string_view, concepts, enable_if, virtual destructor, noexcept move, pimpl, lifetime, invalidation, shared_ptr, unique_ptr."
 ---
 
-# Stroustrup-Style C++⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌​‌‌​​‍​​​‌‌‌‌‌‍​‌‌​​​‌‌‍​‌​​​​‌​‍​​​​‌​​‌‍​‌​​‌​​​⁠‍⁠
+# Stroustrup-Style C++
 
 ## Load protocol
 
@@ -127,3 +127,7 @@ Can the seam be wrapped without breaking ABI?
 - If a C interface forces raw pointers, pair them with `not_null`, `span`, `zstring`, or explicit size/lifetime comments at the seam and keep the unsafeness from spreading inward.
 
 The Stroustrup target is not "code that looks modern." It is code whose safety and performance story survives tooling, refactoring, and scale.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

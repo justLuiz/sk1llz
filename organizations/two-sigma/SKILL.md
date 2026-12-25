@@ -10,7 +10,7 @@ description: >-
   backtesting.
 ---
 
-# Two Sigma ML at Scale⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌​​‌​​‌‍​​​​‌‌‌​‍​​‌‌​‌‌‌‍‌​‌​‌‌​​‍​​​​‌​​‌‍‌‌​‌​​‌​⁠‍⁠
+# Two Sigma ML at Scale
 
 This skill is for research-factory work, not generic "train a model" work. The edge is usually not the learner. It is the protocol that makes leakage, false discovery, and implementation drag harder than finding signal.
 This file is intentionally self-contained. Do not load extra material unless the user explicitly asks for formulas, citations, or implementation code.
@@ -133,3 +133,7 @@ A good outcome in this style has all of the following:
 - Every reported winner includes trial count and validation protocol.
 - Portfolio construction is specified tightly enough that factor drift is detectable.
 - The claimed edge survives costs, turnover, and regime inspection.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

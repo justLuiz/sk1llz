@@ -3,7 +3,7 @@ name: kelley-zig-philosophy
 description: "Write Zig in Andrew Kelley's style: explicit ownership, visible control flow, compile-time used for proof or specialization instead of cleverness, and ABI-aware data layout. Use when writing or reviewing Zig systems code, choosing allocators and lifetime models, debugging comptime or result-location bugs, or designing FFI/MMIO boundaries. Triggers: zig, comptime, allocator, ownership, lifetime, packed struct, extern struct, sentinel slice, OutOfMemory, result location semantics, ArrayList.items."
 ---
 
-# Andrew Kelley Zig Philosophy⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌​‌‌​‌‌‍‌​‌‌​‌​‌‍‌‌‌‌​‌​‌‍​‌​‌‌‌​‌‍​​​​‌​‌​‍‌‌‌‌‌​‌​⁠‍⁠
+# Andrew Kelley Zig Philosophy
 
 Kelley-style Zig is not "metaprogram aggressively because the language lets you." It is "make the bytes, control flow, and failure modes obvious enough that someone can predict the machine consequences by reading the source."
 
@@ -104,3 +104,7 @@ Kelley-style Zig is not "metaprogram aggressively because the language lets you.
 
 - This skill is intentionally self-contained. Do not load extra material for normal Zig implementation or review work.
 - Leave this skill only when the task is primarily about Zig version migration, `std.Build` or package-manager churn, or target-specific ABI or linker behavior; those are toolchain problems, not philosophy problems.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

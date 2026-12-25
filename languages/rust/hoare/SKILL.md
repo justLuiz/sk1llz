@@ -3,7 +3,7 @@ name: hoare-rust-origins
 description: "Design Rust APIs and low-level code around Hoare's original trade-offs: explicit ownership, explicit allocation, move-over-share, and safety without GC. Use when writing unsafe Rust, FFI, async or address-sensitive code, intrusive or graph-shaped data structures, or when borrow-checker friction suggests the ownership model is wrong. Triggers: unsafe, FFI, Pin, Rc, Arc, RefCell, lifetimes, aliasing, self-referential, graph, Send, Sync, arena."
 ---
 
-# Hoare Rust Origins⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​‌​​‌​‌‍‌‌​​​​‌‌‍​​​​‌‌​‌‍‌​​‌‌​‌​‍​​​​‌​‌​‍​​‌​​‌‌‌⁠‍⁠
+# Hoare Rust Origins
 
 Use this skill when the problem is about aliasing, address stability, or API shape. Do not use it for beginner syntax, trait boilerplate, or ordinary application code that already fits Rust's defaults.
 
@@ -85,3 +85,7 @@ Use this skill when the problem is about aliasing, address stability, or API sha
 - If you need stable identity plus mutation plus cycles, use arenas with generation checks before you even consider self-referential structs.
 
 Hoare-style Rust is not "never share". It is "make sharing expensive enough that you only do it when the semantics truly demand it."
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

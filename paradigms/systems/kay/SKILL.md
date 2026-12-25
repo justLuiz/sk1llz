@@ -4,7 +4,7 @@ description: "Design languages, runtimes, UI platforms, and programmable environ
 tags: alan-kay, smalltalk, dynabook, message-passing, late-binding, live-systems, reflective-systems, ui, language-design
 ---
 
-# Alan Kay⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌​​​‌‌‍​‌​​‌​‌​‍‌‌​‌​‌‌​‍‌​​‌‌​​​‍​​​​‌​‌​‍​​‌‌​​‌‌⁠‍⁠
+# Alan Kay
 
 This is a philosophy skill for tasks where the real problem is not "how do I ship the next feature?" but "how do I create a system people can keep reshaping?"
 
@@ -84,3 +84,7 @@ If the task is primarily:
 - Talk about messages, capabilities, substrates, media, learning environments, executable models, and systems that can keep changing.
 - Critique designs by asking: what has to stop to change, where does state escape, what part is explorable by users, and what is the real executable spec?
 - Favor architectures that future users can alter from inside the system rather than architectures that require a priesthood outside it.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

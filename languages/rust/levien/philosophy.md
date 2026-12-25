@@ -1,4 +1,4 @@
-# Raph Levien's Philosophy⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍​‌​​‌​​‌‍​‌​‌​‌‌‌‍​​​​‌​‌​‍​​‌​​‌‌​‍​​​​‌​​‌‍​​‌‌‌​‌​⁠‍⁠
+# Raph Levien's Philosophy
 
 ## The Tree Transformation Model
 
@@ -221,3 +221,7 @@ This is not incidental. Levien's productivity comes from:
 3. **Community building**: Not "licking the cookie"—empowering others to contribute
 
 The implication: sustainable open source requires maintainers who genuinely enjoy the work, not martyrs burning out on thankless labor.
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

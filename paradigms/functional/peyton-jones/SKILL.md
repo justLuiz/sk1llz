@@ -4,7 +4,7 @@ description: "Practical GHC-facing Haskell guidance for diagnosing space leaks, 
 tags: haskell, ghc, optimization, strictness, laziness, profiling, rewrite-rules, specialization
 ---
 
-# Peyton Jones Practical Haskell⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌‌‌​​‌‍​‌‌​‌​​​‍‌‌‌‌​​‌‌‍‌​​‌​‌‌‌‍​​​​‌​‌​‍‌​​​​​‌‌⁠‍⁠
+# Peyton Jones Practical Haskell
 
 This is a process skill for Haskell code where semantics, sharing, and compiler transforms interact. The goal is not "make GHC optimize harder"; it is "choose a representation and pragma story that GHC can exploit without changing retention or code size in the wrong direction."
 
@@ -126,3 +126,7 @@ This skill is intentionally self-contained.
 - You can explain the change in terms of sharing, cardinality, or unfolding availability, not "the benchmark went up".
 - You have one artifact that proves the old story was wrong or the new story is right.
 - You know which budget you spent: heap, code size, compile time, register pressure, or lost sharing.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

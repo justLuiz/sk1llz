@@ -1,4 +1,4 @@
-# Expert Traps & Empirical Data⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​​‌​‌‌​‍‌‌‌​​​‌‌‍‌​‌‌‌​‌‌‍‌​‌‌​​​​‍​​​​‌​‌​‍‌‌‌‌‌‌​​⁠‍⁠
+# Expert Traps & Empirical Data
 
 Concrete examples, version-specific numbers, and the original BDFL reasoning behind Python's controversial design choices. Load this file when you need to justify a refactor, pick between container types, or explain a non-obvious gotcha in review.
 
@@ -309,3 +309,7 @@ From python-history.blogspot.com/2009/01/pythons-design-philosophy.html (Guido's
 - "Punctuation characters should be used conservatively, in line with their common use in written English or high-school algebra."
 
 These are the rules Guido actually used while designing the language — the Zen of Python was a retroactive codification by Tim Peters. When the Zen and these hints conflict (they sometimes do on "purity vs pragmatism"), Guido's pragmatism rules win.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -4,7 +4,7 @@ description: "Make research, portfolio, and execution decisions in a D.E. Shaw s
 tags: trading, computational-finance, quantitative, stat-arb, market-microstructure, risk, portfolio-construction
 ---
 
-# D.E. Shaw Computational Finance⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌​​‌​‌‌‍‌‌​​​‌‌​‍​‌​​‌‌​‌‍​‌‌‌​‌‌​‍​​​​‌​‌​‍​‌‌​‌‌​​⁠‍⁠
+# D.E. Shaw Computational Finance
 
 This skill is for turning vague quant ideas into evidence that survives hostile implementation. The stance is simple: a result is not real until it survives multiple-testing controls, point-in-time data checks, borrow and impact frictions, and crowding stress.
 
@@ -118,3 +118,7 @@ If portfolio construction is the bottleneck:
   Hypothesis generation, factor combinations, alternative hedges, and execution design. Explore broadly, but keep a written falsification rule and a live economics check.
 - Low freedom:
   Timestamp handling, validation splits, borrow assumptions, cost accounting, and reporting claims. These are not creative surfaces. Use explicit gates and reject "close enough" shortcuts.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -3,7 +3,7 @@ name: cox-tooling-excellence
 description: "Apply Russ Cox style to exported Go APIs, module graphs, and toolchain policy. Use when designing public packages, changing go.mod or toolchain settings, publishing releases, or debugging compatibility, MVS, retract, replace, GODEBUG, go mod tidy, go fix, or semantic import versioning issues. Triggers: backward compatibility, minimal version selection, /v2, private proxy, checksum, gorelease, toolchain, go line."
 ---
 
-# Cox Tooling Excellence⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌‌‌​​​​‍‌​‌​​​​​‍​​​​​​‌​‍‌​‌​‌‌​‌‍​​​​‌​‌​‍​‌​‌​‌‌‌⁠‍⁠
+# Cox Tooling Excellence
 
 Optimize for boring releases. In this style, "works for my build" is not success; success is that users get a predictable build graph, a stable API surface, and an obvious migration path when change is unavoidable.
 
@@ -86,3 +86,7 @@ Before reviewing a release candidate, read the target module's `go.mod`, exporte
 ## When to escalate to `/v2`
 
 Cut a new major version when you cannot preserve the old name and old type relationships at the same time: changed function signatures, redefined exported semantics, removed symbols, or a package that has accreted mutually incompatible responsibilities. Keep the old line stable, document the migration, and let users move incrementally.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -3,7 +3,7 @@ name: minervini-swing-trading
 description: Apply Mark Minervini's SEPA/VCP swing-trading framework to discretionary chart review, screen design, backtests, and post-trade diagnosis. Use when the task mentions Minervini, SEPA, VCP, trend template, cheat entry, low cheat, power play, high tight flag, base count, climax top, or breakout failure.
 ---
 
-# Minervini Swing Trading⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​‌​‌‌‌​‍​‌‌‌‌‌‌‌‍​​‌​‌‌‌‌‍​‌‌‌​‌​​‍​​​​‌​​‌‍​‌‌​‌​​​⁠‍⁠
+# Minervini Swing Trading
 
 This skill is for `Stage 2` momentum continuation, not bottom-fishing. Use it to judge whether a chart is early, properly compressed, and still under accumulation, or whether it only looks clean because you are late.
 
@@ -81,3 +81,7 @@ This skill is for `Stage 2` momentum continuation, not bottom-fishing. Use it to
 - For `screeners` and `backtests`, keep the numeric thresholds above explicit and separate `stage`, `base count`, `entry type`, and `damage rules`; do not collapse them into one fuzzy score.
 - If a chart is ambiguous between `cheat`, `low cheat`, and `power play`, prefer `skip` over a forced label. This style makes money by being selective, not by always having an opinion.
 - If the user asks for automation, encode post-entry `damage detection` and `market-regime adjustment` logic; a pure entry scanner is not faithful to Minervini's real edge.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

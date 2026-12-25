@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Modified from https://github.com/copyleftdev/sk1llz (Apache-2.0). The git history shows the changes.
 """Generate skills.json manifest from repository structure."""
 
 import json
@@ -80,11 +81,12 @@ def extract_category_and_tags(path: Path, frontmatter: dict) -> tuple[str, list[
     return category, tags
 
 def get_skill_files(skill_dir: Path) -> list[str]:
-    """Get list of files in a skill directory."""
+    """List the files of a skill, including those in subfolders, relative to its directory."""
     files = []
-    for f in skill_dir.iterdir():
-        if f.is_file() and not f.name.startswith('.'):
-            files.append(f.name)
+    for f in skill_dir.rglob("*"):
+        rel = f.relative_to(skill_dir)
+        if f.is_file() and not any(p.startswith('.') or p == "__pycache__" for p in rel.parts):
+            files.append(rel.as_posix())
     return sorted(files)
 
 def generate_manifest() -> dict:
@@ -125,8 +127,8 @@ def generate_manifest() -> dict:
     manifest = {
         "version": "1.0.0",
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "repository": "https://github.com/copyleftdev/sk1llz",
-        "raw_base_url": "https://raw.githubusercontent.com/copyleftdev/sk1llz/master",
+        "repository": "https://github.com/sammyjoyce/sk1llz",
+        "raw_base_url": "https://raw.githubusercontent.com/sammyjoyce/sk1llz/master",
         "skill_count": len(skills),
         "skills": skills,
     }

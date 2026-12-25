@@ -4,7 +4,7 @@ description: "Practical Zig decision guide in Loris Cro's style: use Zig as a to
 tags: zig, build-system, c-interop, async, cross-compilation, package-management, testing
 ---
 
-# Cro Practical Zig⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​​​‌​‌‍‌‌​‌‌‌​​‍‌‌​​​​‌​‍‌​​​​‌​‌‍​​​​‌​‌​‍‌​​​​​​​⁠‍⁠
+# Cro Practical Zig
 
 ## Start Here
 
@@ -101,3 +101,7 @@ tags: zig, build-system, c-interop, async, cross-compilation, package-management
 
 - High freedom: data structures, internal APIs, and how much Zig to introduce into an existing codebase.
 - Low freedom: ABI boundaries, build graph wiring, cross-target flags, package sourcing, and future cancellation or await discipline. Small mistakes here create failures that look random later.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

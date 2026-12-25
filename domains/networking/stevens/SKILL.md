@@ -4,7 +4,7 @@ description: Understand network protocols in the style of W. Richard Stevens, au
 tags: networking, tcp, udp, sockets, unix, protocols, ip, http, systems-programming, low-level
 ---
 
-# W. Richard Stevens Network Protocol Style Guide⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍​​​‌​​‌‌‍‌​‌‌​​​‌‍​‌‌‌‌​‌‌‍​​‌​‌‌‌‌‍​​​​‌​​‌‍‌‌​‌‌​​​⁠‍⁠
+# W. Richard Stevens Network Protocol Style Guide
 
 ## Overview
 
@@ -779,3 +779,7 @@ Stevens approaches networking by asking:
 - RFC references for every claim
 - Real behavior over documented behavior
 - "Show me the packets"
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

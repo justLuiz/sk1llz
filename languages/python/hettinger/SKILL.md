@@ -12,7 +12,7 @@ description: >
   cached_property, total_ordering, super, MRO.
 ---
 
-# Hettinger-Style Idiomatic Python⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌​‌​‌​​‍​‌‌​​​‌​‍‌‌​​​​​​‍‌​​​​​‌​‍​​​​‌​‌​‍‌​​‌​​​​⁠‍⁠
+# Hettinger-Style Idiomatic Python
 
 ## Load Boundaries
 
@@ -96,3 +96,7 @@ Before you rewrite anything, ask:
 - If cache tuning is guesswork, instrument with `cache_info()` before changing `maxsize`.
 - If sorting rules read like a mini-language, split them into stable passes or named helper keys.
 - If the MRO story takes longer than a comment to explain, prefer composition.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

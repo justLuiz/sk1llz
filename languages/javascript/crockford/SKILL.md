@@ -10,7 +10,7 @@ description: >-
   factories, or class-free JavaScript.
 ---
 
-# Crockford After The Book⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​‌​​‌​‍​​‌‌‌‌‌​‍​​​‌‌‌‌‌‍​​‌​‌​​​‍​​​​‌​​​‍‌‌‌​‌‌‌‌⁠‍⁠
+# Crockford After The Book
 
 Treat Crockford as a risk-control doctrine, not a nostalgia act. The point is not to look old-fashioned; the point is to stay out of the parts of JavaScript where parser ambiguity, capability leakage, prototype tricks, and silent coercion hide bugs for years.
 
@@ -96,3 +96,7 @@ node languages/javascript/crockford/scripts/jslint_check.js path/to/file.js
 Treat the bundled checker as a preflight, not the final judge. It does not catch restricted-production ASI traps, function-in-loop issues, or the stricter arrow/function-position rules from upstream JSLint.
 
 **If the change touches parser-sensitive code, loop-created closures, sandboxing, or security boundaries:** also run upstream JSLint if it is available in the environment. A green result from the local script alone is not enough for those cases.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

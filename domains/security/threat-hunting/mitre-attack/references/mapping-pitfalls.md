@@ -1,4 +1,4 @@
-# ATT&CK Mapping Pitfalls — Expert Catalogue⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​‌‌‌‌​‌‍‌‌​​​​​‌‍‌​‌‌‌‌​​‍​‌‌‌​‌‌​‍​​​​‌​‌​‍‌‌​​‌​​​⁠‍⁠
+# ATT&CK Mapping Pitfalls — Expert Catalogue
 
 Load this file only when mapping a CTI report, an incident narrative, or raw telemetry that will be **published, shared with another team, or used to drive detection engineering**. Do not load it for ad-hoc hunt-query drafting.
 
@@ -160,3 +160,7 @@ Every published mapping must include:
 4. **Versioned permalinks** on every technique reference.
 5. **Parent technique cited alongside sub-technique** on first reference.
 6. **At least two analysts' names** on anything published externally. MITRE's own team does two reviews minimum.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

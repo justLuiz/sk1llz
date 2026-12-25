@@ -1,4 +1,4 @@
-# Schema Evolution — The Real Compatibility Matrix⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌​‌​​‌‍‌​​​‌​​‌‍​​​‌‌‌​​‍‌‌‌‌​​​‌‍​​​​‌​‌​‍​​​‌​‌‌‌⁠‍⁠
+# Schema Evolution — The Real Compatibility Matrix
 
 Load this before proposing any schema change. The matrix below is what actually happens in production, not the simplified "always add optional fields" advice.
 
@@ -116,3 +116,7 @@ When a "safe" change breaks prod, check in this order:
 5. Is a **middleware/translator** rewriting events in flight? → It may be filtering your new field.
 
 If none of the above, the change wasn't safe. Revert first, diagnose second.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -4,7 +4,7 @@ description: AQR-style factor-investing heuristics for building and diagnosing l
 tags: quantitative, factor-investing, risk-management, portfolio, backtesting, finance
 ---
 
-# AQR Factor Investing⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​‌‌‌‌​‌‍​​​‌‌‌​​‍‌​‌​​​​​‍‌‌​‌​‌​‌‍​​​​‌​‌​‍​‌‌​​‌‌​⁠‍⁠
+# AQR Factor Investing
 
 This skill is for the gap between a pretty academic factor and a book you can
 actually survive in live capital. The AQR lesson is that data lags, neutrality
@@ -175,3 +175,7 @@ matter at least as much as the headline factor.
 - Do NOT load the reference files for conceptual debates, asset-allocation
   conversations, or "should we believe factors at all?" discussions. They are
   implementation documents and will bias you toward premature concreteness.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

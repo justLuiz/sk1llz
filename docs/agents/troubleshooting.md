@@ -1,4 +1,4 @@
-# Troubleshooting⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌​​‌‌‌‍‌​‌​​‌​​‍​​‌​​‌‌‌‍​​​​​‌​‌‍​​​​‌​​‌‍​‌​​‌‌‌‌⁠‍⁠
+# Troubleshooting
 
 - If `web_search_exa` returns `401` or empty token-based failures, proceed with a plain web search tool and open only primary references tied to the current domain, then resume the workflow from the same rubric checkpoints to avoid losing review continuity.
 - If no knowledge delta appears after rewriting (e.g., many introductory sentences remain), add expert-level decision heuristics before polishing prose; the common failure is satisfying format but missing practitioner-specific consequences.
@@ -17,3 +17,7 @@
 - If `gh pr merge` fails with `Your local changes ... would be overwritten by checkout`, the blocker is the current worktree, not the PR itself; merge from a clean detached or temp worktree, or explicitly clean the local dirt only if the user asked for that, but do not treat it as a branch-code failure.
 - If merged branches are not removed by a `--merged master` cleanup pass, check `git branch -vv` for `[gone]` tracking refs; a branch can be stale after remote auto-delete even when it does not appear in the merged set yet.
 - If the current branch tracks `[gone]` and still has a local-only head commit, do not assume it missed `master`: a squash-merged PR will delete the remote branch while leaving the original branch commit outside `master`, so confirm with `gh pr list/view --head <branch>` or the `origin/master` log before classifying it as stale.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

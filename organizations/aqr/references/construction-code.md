@@ -1,4 +1,4 @@
-# AQR Factor Construction — Reference Code⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​​​​​​‍​​‌​​‌‌‌‍​‌​​​​‌​‍​​‌‌‌‌​​‍​​​​‌​​​‍‌‌‌‌‌‌​‌⁠‍⁠
+# AQR Factor Construction — Reference Code
 
 **Read this before writing any factor construction code.** This implements the
 decisions justified in the parent SKILL.md (HML Devil, 12-1 skip-month,
@@ -187,3 +187,7 @@ def vol_target(weights: pd.Series, cov: pd.DataFrame, target_vol: float = 0.10) 
 | Target factor idio vol               | 10% annualized                 | AQR house style                 |
 | Canonical value-momentum blend       | 60/40 HML/UMD by dollar        | Asness-Frazzini 2013            |
 | HML denominator (for "pure value")   | CURRENT price, not 6m-lagged   | Asness-Frazzini 2013            |
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

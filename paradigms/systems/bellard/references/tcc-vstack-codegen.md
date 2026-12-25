@@ -1,4 +1,4 @@
-# TCC value-stack code generation⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​​‌​‌‌‍‌​‌​​‌​‌‍‌​​‌‌‌​​‍‌​‌‌​​‌‌‍​​​​‌​‌​‍​‌​‌​‌‌‌⁠‍⁠
+# TCC value-stack code generation
 
 Read this **only** if you are designing a non-optimizing compiler, JIT codegen, or DSL backend. The technique is what makes TCC compile ~9x faster than GCC and fit in ~100KB while still being a real C99 compiler.
 
@@ -93,3 +93,7 @@ You will outgrow the value-stack approach when **any** of these become true:
 - You need precise debug info that maps back to source-level expressions (requires keeping AST or equivalent).
 
 At that point you have a real compiler problem and you should build (or use) an SSA IR. Don't try to retrofit one onto a vstack codegen — start over with the IR up front. TCC has been forked many times by people who tried; none of the forks shipped.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

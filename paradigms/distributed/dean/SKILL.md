@@ -3,7 +3,7 @@ name: dean-warehouse-scale-distributed
 description: "Jeff Dean style for interactive, warehouse-scale distributed systems where fanout, skew, and shared-cluster interference dominate. Use when designing or debugging multi-tenant services, large fanout RPC graphs, data platforms, storage schemas, sharding strategies, tail-latency mitigation, straggler handling, or load-balancing at Google-like scale. Triggers: p99, hedge requests, tail latency, stragglers, Bigtable, MapReduce, hot shards, selective replication, noisy neighbors."
 ---
 
-# Dean Warehouse-Scale Distributed Systems⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌​‌​​​​‍​‌‌‌‌‌​‌‍​​‌‌‌​​‌‍‌‌​‌​‌‌‌‍​​​​‌​‌​‍​‌‌‌​‌​‌⁠‍⁠
+# Dean Warehouse-Scale Distributed Systems
 
 This skill is for systems that are already "working" but start failing once fanout, skew, and shared-cluster interference show up. It is not a generic distributed-systems primer.
 
@@ -83,3 +83,7 @@ This skill is for systems that are already "working" but start failing once fano
 - Use it when the bug or design problem appears only after fanout, shared-cluster interference, hot partitions, metadata bottlenecks, or stragglers show up.
 - Do not use it for ordinary CRUD services, single-node tuning, or textbook consensus explanations.
 - Keep this skill at the architecture and control-loop level. Once the design choice is clear, switch to the relevant language or storage skill for implementation details.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

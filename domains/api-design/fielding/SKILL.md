@@ -11,7 +11,7 @@ description: >
   Sunset, problem+json.
 ---
 
-# Fielding REST⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌‌​​‌​​‍​​‌‌​​​‌‍‌‌​‌​‌‌‌‍​​​​‌‌​‌‍​​​​‌​‌​‍​​​‌​​​‌⁠‍⁠
+# Fielding REST
 
 Use this skill for public, partner, standards-like, or multi-tenant HTTP APIs that need years of independent evolution. Do not use it for one-client integrations unless the interface must stay intermediary-visible and independently evolvable.
 
@@ -168,3 +168,7 @@ Do not collapse them.
 - Are concurrent writes protected by strong validators?
 - Does every partial-update format have clear discovery and conflict semantics?
 - Is deprecation discoverable before shutdown, with migration docs linked at runtime?
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

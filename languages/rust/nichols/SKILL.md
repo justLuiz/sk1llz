@@ -3,7 +3,7 @@ name: nichols-practical-rust
 description: "Apply Carol Nichols style practical Rust judgment to libraries, binaries, async services, and crate reviews. Use when changing public APIs, Cargo features, MSRV, tokio control flow, error boundaries, or unsafe edges. Triggers: Rust, Cargo.toml, tokio, semver, feature flags, crates.io, async cancellation, MSRV."
 ---
 
-# Nichols Practical Rust⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​​‌‌‌‌‍‌​​‌​​​‌‍​‌​​‌​​​‍​​​​‌‌‌‌‍​​​​‌​​‌‍​‌​​‌‌‌‌⁠‍⁠
+# Nichols Practical Rust
 
 Carol Nichols style means shipping the simplest Rust that will still be easy to evolve on crates.io and easy for the next maintainer to operate. Prefer explicit contracts, boring data flow, and stable dependency behavior over clever type gymnastics.
 
@@ -98,3 +98,7 @@ Before doing anything significant, ask yourself:
 - Async code has a believable drop and shutdown story.
 - `rust-version` matches the actual syntax, tooling, and dependency floor you now require.
 - Errors are useful at the boundary where humans and other crates consume them.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -1,4 +1,4 @@
-# Distributed Systems Masters⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍‌‌‌‌‌​‌‌‍‌​​‌‌‌​​‍​​‌‌​‌​​‍‌‌​​​​​​‍​​​​‌​‌​‍‌‌‌‌​‌​‌⁠‍⁠
+# Distributed Systems Masters
 
 > "A distributed system is one in which the failure of a computer you didn't even know existed can render your own computer unusable." — Leslie Lamport
 
@@ -53,3 +53,7 @@ These masters agree on:
 - [Designing Data-Intensive Applications](https://dataintensive.net/)
 - [TLA+ Resources](https://lamport.azurewebsites.net/tla/tla.html)
 - [Google Research Papers](https://research.google/pubs/)
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

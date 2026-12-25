@@ -1,4 +1,4 @@
-# HotSpot C2 — Field Notes & Failure Modes⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌‌​‌‌​​‍‌‌‌‌​‌​​‍‌‌​​​​​​‍‌‌‌‌‌​​‌‍​​​​‌​‌‌‍‌​‌‌​​​‌⁠‍⁠
+# HotSpot C2 — Field Notes & Failure Modes
 
 Load this file ONLY when diagnosing a specific C2 performance problem, tuning
 inlining/EA, or writing code that must stay on the C2 fast path. Do NOT load
@@ -217,3 +217,7 @@ Mitigation:
 thread CPU time. A method showing "3571 ms" in the compile log may be 300 ms
 of actual C2 thread work starved by GC or other compile tasks. Correlate with
 `perf stat -t <C2_tid>` before blaming the compiler.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

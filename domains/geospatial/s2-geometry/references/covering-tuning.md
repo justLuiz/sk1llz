@@ -1,4 +1,4 @@
-# S2 RegionCoverer Tuning — The Expert Reference⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​‌‌‌​‌​‍‌​‌‌​​‌​‍​‌‌​​​​‌‍‌​‌​‌‌‌‌‍​​​​‌​‌​‍​​​‌​‌​​⁠‍⁠
+# S2 RegionCoverer Tuning — The Expert Reference
 
 This is the calibration reference for `S2RegionCoverer`. Read this **before**
 picking `max_cells`, `min_level`, `max_level`, or `level_mod` for any production
@@ -152,3 +152,7 @@ For `ApproxArea` and `ExactArea`, the cell shape matters because cells at the
 same level vary in area by up to **~2×** (see the S2 Cell Statistics page:
 at level 16, min = 11,880 m², max = 24,909 m²). Never assume "level N" means
 "uniform N square meters".
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -4,7 +4,7 @@ description: "Write C++ in the Alexandrescu / Modern C++ Design tradition, but w
 tags: policy-based-design, templates, metaprogramming, generic-programming, c++20, c++23, concepts, ebco, type-erasure, crtp
 ---
 
-# Alexandrescu — Policy-Based Design (C++)⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌​​‌‌​‍‌​​‌‌‌​‌‍‌​​‌‌‌‌‌‍‌‌​​​​‌​‍​​​​‌​‌​‍​‌‌‌‌‌​​⁠‍⁠
+# Alexandrescu — Policy-Based Design (C++)
 
 ## Load map
 
@@ -114,3 +114,7 @@ Counterintuitive rule: if the hot path already pays for heap allocation, I/O, RP
 - If deleting one template parameter keeps the tests green, delete it.
 - If two policy choices are never mixed in one process, prefer separate named types over one mega-template.
 - If callers need interoperability more than they need branch-free codegen, choose stable type identity over policy purity.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

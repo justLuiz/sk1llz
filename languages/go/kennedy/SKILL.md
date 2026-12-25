@@ -4,7 +4,7 @@ description: "Apply Bill Kennedy's Go engineering style when correctness, latenc
 tags: go, runtime, scheduler, gc, profiling, tracing, escape-analysis, channels, goroutines, semantics
 ---
 
-# Kennedy Mechanical Sympathy⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌‌​​​​‍​​‌‌​‌​​‍​‌‌​​‌‌‌‍‌​​‌​‌‌‌‍​​​​‌​​‌‍‌​‌‌‌​‌​⁠‍⁠
+# Kennedy Mechanical Sympathy
 
 Bill Kennedy style is not "micro-optimize Go." It is "preserve integrity, then make the runtime bill explicit." If you cannot name the copy, allocation, queueing rule, or scheduler consequence you are buying, you are still guessing.
 
@@ -156,3 +156,7 @@ A Kennedy-style change is done when you can state, in one sentence each:
 - which runtime bill you reduced,
 - which measurement proved it,
 - and which guarantee you intentionally kept or gave up.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

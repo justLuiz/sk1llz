@@ -4,7 +4,7 @@ description: Engineer trading and market-data paths for tail-latency rather than
 tags: trading, low-latency, market-making, hft, dpdk, onload, af-xdp, numa, networking, real-time
 ---
 
-# Citadel Low Latency Systems⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​​​​​‌​‍‌​​‌‌‌‌‌‍‌‌​​​‌‌‌‍​‌​‌​​‌‌‍​​​​‌​​‌‍‌‌​‌​​‌‌⁠‍⁠
+# Citadel Low Latency Systems
 
 This skill is for systems where `p99.99` matters more than average throughput. Default stance: assume the first regression is topology or coherency, not algorithmic complexity.
 
@@ -85,3 +85,7 @@ When applying this skill, produce:
 - the chosen wait model: `interrupt`, `busy-poll`, or `full bypass`,
 - the topology plan: socket, IRQ, queue, and memory placement,
 - the single next experiment, its expected failure mode, and the metric that invalidates the hypothesis.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

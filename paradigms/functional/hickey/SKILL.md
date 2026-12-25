@@ -6,7 +6,7 @@ description: "Use Rich Hickey's simplicity lens to decomplect value, identity, t
 This skill is for system-shape decisions, not Clojure syntax.
 Use it when the bug is "duplicate effects", "mystery retries", "lazy code read too much", or "functional code still feels brittle under load".
 
-## Mandatory loading triggers⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌‌‌‌​​‍​​‌​​‌‌‌‍​‌‌‌‌​‌​‍‌​​​‌​​​‍​​​​‌​​‌‍‌​‌‌‌‌​‌⁠‍⁠
+## Mandatory loading triggers
 - Before redesigning boundaries or critiquing architecture, READ `references/philosophy.md`.
 - Before scanning an existing `.clj` file for obvious complexity smells, inspect `scripts/simplicity_check.clj`.
 - Do NOT load `scripts/simplicity_check.clj` for concurrency diagnosis, STM tuning, or performance work; it is a smell scanner, not runtime truth.
@@ -124,3 +124,7 @@ NEVER use `compare-and-set!` as if it were value equality because it is easy to 
 - If replaying yesterday's inputs cannot reproduce today's behavior, time leaked into the model.
 - If changing the scheduler changes business meaning, coordination leaked into the model.
 - If the only reason a mutable cell exists is "it was convenient to thread through here", delete it or push it outward.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

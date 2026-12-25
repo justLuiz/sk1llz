@@ -1,4 +1,4 @@
-# S2 Proximity Search, Geofencing, and Sharding Patterns⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​​​​​​‌‍‌​​‌​‌‌​‍‌​‌​​​​‌‍‌‌‌​​‌‌​‍​​​​‌​‌​‍‌​‌‌​‌‌​⁠‍⁠
+# S2 Proximity Search, Geofencing, and Sharding Patterns
 
 Concrete patterns that have survived production. Each comes with the gotcha
 that made the prior version wrong.
@@ -165,3 +165,7 @@ approximate — same level varies up to ~2× in area.
 **Rule of thumb**: pick the index level where ~90% of your queries return
 between 1 and 10 cells in their covering. Too coarse → post-filter dominates.
 Too fine → covering fan-out dominates. Measure both.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

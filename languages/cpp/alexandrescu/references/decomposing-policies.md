@@ -1,4 +1,4 @@
-# Decomposing an Inheritance Hierarchy into Orthogonal Policies⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​‌​​‌​‍‌‌‌‌​​‌‌‍​‌‌‌​‌‌‌‍‌‌‌​​​‌‌‍​​​​‌​‌​‍‌​‌‌​‌‌‌⁠‍⁠
+# Decomposing an Inheritance Hierarchy into Orthogonal Policies
 
 Load this file only when you are **actually refactoring an existing class** into policies, or **designing one from scratch** and have already answered "yes" to the five questions in `SKILL.md`. For deciding whether to use policies at all, the decision tree in `SKILL.md` is sufficient — don't load this.
 
@@ -148,3 +148,7 @@ static_assert(sizeof(MessageQueue<>) == sizeof(RingBuffer<Message, 1024>),
 | A policy has nontrivial state | Construction order now matters | Either make it stateless, or make it the sole owner of that state |
 | Users instantiate all N policies in every call site | You leaked the template into public API | Provide a named default alias |
 | A policy's interface uses `virtual` | You have reinvented runtime polymorphism with extra syntax | Delete the policy; use an interface and virtual dispatch directly |
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

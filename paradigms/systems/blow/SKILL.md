@@ -4,7 +4,7 @@ description: "Build languages, compilers, asset pipelines, and game-engine subsy
 tags: compiler, language-design, game-dev, game-engine, data-oriented, metaprogramming, jai, performance, tooling
 ---
 
-# Jonathan Blow⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​​​​​‌‌‍​​​​‌​‌​‍‌​‌​​‌‌‌‍‌​​‌‌‌​​‍​​​​‌​​‌‍‌‌‌​‌​​​⁠‍⁠
+# Jonathan Blow
 
 Use this skill as a compact philosophy/mindset guide. It is self-contained.
 Do NOT load generic compiler or renderer background material unless the user
@@ -185,3 +185,7 @@ explicitly asks for history, citations, or a broader survey.
 - Make costs visible: hidden allocation, dispatch, branchiness, rebuild
   invalidation, data scattering, or extra mental model.
 - Prefer a smaller primitive plus a clear migration path over a feature pile.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

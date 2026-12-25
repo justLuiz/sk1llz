@@ -3,7 +3,7 @@ name: google-continuous-fuzzing
 description: "Improve OSS-Fuzz, ClusterFuzz, and CIFuzz integrations for real bug yield: choose harness shape, diagnose plateaued fuzzers, triage unreliable crashes, and avoid corpus-destroying or coverage-killing mistakes. Use when working on OSS-Fuzz project.yaml/build.sh/Dockerfile/CIFuzz, writing or splitting fuzz targets, tuning seed corpora or dictionaries, or debugging timeouts, OOMs, and low-coverage fuzzers. Triggers: oss-fuzz, clusterfuzz, cifuzz, fuzz target, seed corpus, dictionary, timeout, oom, sanitizer, fuzz introspector, unreliable crash."
 ---
 
-# Google Continuous Fuzzing⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​​​‌‌‌​‍​‌​​​‌​‌‍‌​​‌‌‌​‌‍‌​‌​‌​​​‍​​​​‌​‌​‍​​‌‌​​​​⁠‍⁠
+# Google Continuous Fuzzing
 
 Use this as a yield-maximization skill, not a fuzzing primer. The job is to keep ClusterFuzz exploring deeper code every day, not to merely "have fuzzers".
 
@@ -134,3 +134,7 @@ When a target has gone quiet for days, use this order:
 - The binary name, corpus strategy, and sanitizer matrix preserve historical signal instead of resetting it.
 - Public or aggregated corpora, coverage, and Introspector all agree on where the next bottleneck is.
 - CIFuzz runs long enough to be meaningful and fails loudly on real regressions.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

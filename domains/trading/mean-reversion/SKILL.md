@@ -3,7 +3,7 @@ name: scarface-mean-reversion
 description: "Trade dislocations in the style of Scarface Trades: fade statistically stretched moves only after anchor quality, regime, catalyst, and time-decay checks. Use when evaluating Bollinger/%B/z-score/VWAP/weekly-open/pairs-trading mean-reversion setups, deciding whether an extreme is exhaustion or a band-walk continuation, sizing a fade, or building a short-horizon reversion model. Trigger on: mean reversion, Bollinger Bands, z-score, VWAP reversion, weekly open, overextended move, buy the flush, sell the rip, pair spread, cointegration, half-life, fade extreme."
 ---
 
-# Scarface Mean Reversion⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​‌‌​‌‌​‍​‌​‌‌‌​​‍‌‌‌​‌‌‌‌‍​‌​​​​​​‍​​​​‌​‌​‍​‌​‌‌​​‌⁠‍⁠
+# Scarface Mean Reversion
 
 Mean reversion is a dislocation business, not an "oversold" business. The edge is not that price looks extreme; the edge is that price is extreme relative to an anchor other participants actually defend, and the move is occurring in a regime where the anchor still matters.
 
@@ -101,3 +101,7 @@ If borrow, funding, or spread costs widen enough that the expected snap-back bar
 - The best fade is usually a stable regime, a respected anchor, and a move that is stretched enough to matter but not so large that the market is repricing.
 - Small dislocations around objective anchors often outperform dramatic chart extremes around subjective means.
 - If a setup needs multiple narratives to justify why the reversion is "still coming," it is usually no longer a Scarface-style trade.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

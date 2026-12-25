@@ -4,7 +4,7 @@ description: "Turn vague distributed-systems plans into Vogels-style availabilit
 tags: vogels, aws, distributed-systems, reliability, eventual-consistency, static-stability, shuffle-sharding, control-plane, data-plane, cells
 ---
 
-# Vogels Cloud Architecture⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌‌‌​‌​‍​‌​‌​​​‌‍​‌‌‌‌‌‌‌‍​‌‌​‌‌‌‌‍​​​​‌​​‌‍‌‌​‌​​​‌⁠‍⁠
+# Vogels Cloud Architecture
 
 Use this skill when availability, blast radius, and customer-visible behavior matter more than elegance on a diagram.
 
@@ -113,3 +113,7 @@ Before choosing "eventual consistency", ask yourself:
 - MANDATORY: Before compiling primary sources, further reading, or a bibliography for the user, read [`references.md`](references.md).
 - Do NOT load `philosophy.md` for architecture reviews, failure analysis, API design, retry policy, consistency choices, or blast-radius work. The working heuristics are in this file.
 - Do NOT load `references.md` during live debugging or design critique unless the user explicitly asks for citations or source material.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

@@ -3,7 +3,7 @@ name: bolton-rapid-software-testing
 description: "Diagnose and improve software testing using Michael Bolton and James Bach's Rapid Software Testing heuristics. Use when evaluating a test strategy, reviewing automation or regression plans, creating or coaching exploratory sessions, writing charters or debriefs, framing release risk, surfacing testability issues, or defending exploratory work to managers, auditors, or developers. Triggers: exploratory testing, session-based test management, testing vs checking, FEW HICCUPPS, SFDIPOT, charter, debrief, coverage, testability, bug advocacy, \"all tests pass\"."
 ---
 
-# Bolton Rapid Software Testing⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌‌​​‌‌‌‍​​‌‌​​​​‍‌​‌​​‌​‌‍‌‌‌‌​‌​​‍​​​​‌​‌​‍‌‌​​‌​​​⁠‍⁠
+# Bolton Rapid Software Testing
 
 RST is for moments when a team is about to fool itself: green bars are being mistaken for product knowledge, scripts are being mistaken for coverage, or bug counts are being mistaken for tester productivity.
 
@@ -87,3 +87,7 @@ RST also prefers activity-based management over artifact-based management. Large
 - If you have less than an hour, run one short survey session.
 - Report the top three risks noticed, the biggest unexamined area, and the main testability issue.
 - End with the next charter you would run if given another session.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

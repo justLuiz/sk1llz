@@ -1,4 +1,4 @@
-# Sigma Rules Reference⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌​‌​‌‌‌​‍​​‌​‌​​​‍‌‌‌​‌​‌‌‍​​‌‌‌‌‌‌‍​‌‌​​​‌‌‍​‌​​​‌‌​‍​​‌‌‌‌​​‍​​​​‌​​‌‍‌​​​‌‌‌​⁠‍⁠
+# Sigma Rules Reference
 
 ## Rule Structure
 
@@ -311,3 +311,7 @@ detection:
 - Missing false positive documentation
 - Hardcoded environment-specific values
 - Untested rules in production
+
+---
+
+*From [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

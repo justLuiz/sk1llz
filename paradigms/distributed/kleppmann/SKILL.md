@@ -3,7 +3,7 @@ name: kleppmann-data-intensive
 description: "Decision heuristics for data-intensive distributed systems: invariants, isolation anomalies, CDC/outbox cutovers, log-first architectures, quorum edge cases, multi-partition workflows, and CRDT or local-first trade-offs. Use when designing or reviewing databases, event-driven systems, stream processors, multi-region replication, offline sync, or consistency guarantees. Triggers: distributed systems, DDIA, Martin Kleppmann, replication, serializability, CDC, outbox, event log, materialized view, quorum, CRDT, local-first."
 ---
 
-# Kleppmann: Data-Intensive Systems⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​​​‌‌​‍‌​‌‌‌​​‌‍​​‌‌‌‌‌​‍​‌​‌‌‌‌​‍​​​​‌​​‌‍‌​‌‌​​‌‌⁠‍⁠
+# Kleppmann: Data-Intensive Systems
 
 Read this file end to end before giving distributed-systems advice.
 This skill is intentionally self-contained.
@@ -163,3 +163,7 @@ Those four areas need concrete proofs, rehearsals, or failure drills, not taste.
 - If the product cannot tolerate cross-view skew, stop reading from projections for that flow.
 - If CRDT semantics are surprising in user tests, move back toward server-ordered collaboration for that object type instead of patching semantics ad hoc.
 - If durability math looks scary, reduce blast radius before adding more replicas: fewer partitions per node, faster repair, or smaller failure domains often beat blind cluster growth.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

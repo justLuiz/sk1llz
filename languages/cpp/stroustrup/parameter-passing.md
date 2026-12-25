@@ -1,4 +1,4 @@
-# Parameter Passing — Core Guidelines F.15–F.18⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌​‌​​​‌​‍​‌‌‌​‌​‌‍​​‌‌‌​‌‌‍​​‌‌​‌‌‌‍​​​​‌​​‌‍‌​‌​​​​‌⁠‍⁠
+# Parameter Passing — Core Guidelines F.15–F.18
 
 The full decision matrix Stroustrup and Sutter codified. Load when you're writing a new signature, reviewing an API, arguing about `const T&` vs `T`, or chasing a hot-loop regression.
 
@@ -115,3 +115,7 @@ Anti-patterns:
 - **Default argument that is a temporary bound to `T&`:** `void f(T& x = T{});` — forbidden pre-C++20, surprising in C++20. Use overloads instead.
 - **Passing `std::initializer_list<T>` by reference:** init lists are cheap (two pointers); pass by value.
 - **"Universal reference" in a non-deduced context:** `void f(std::vector<int>&& v)` is **not** forwarding — it's an rvalue-only parameter. Forwarding requires the `&&` to apply to a directly-deduced template parameter.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

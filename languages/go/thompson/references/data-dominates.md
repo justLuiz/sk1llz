@@ -1,4 +1,4 @@
-# Data Dominates: Tables over Control Flow⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌​‌​​‌​‍‌‌​‌‌‌‌‌‍​​​‌‌​‌​‍‌‌​‌​‌​‌‍​​​​‌​‌​‍​​‌‌‌​​​⁠‍⁠
+# Data Dominates: Tables over Control Flow
 
 Load this only when you are about to write (or refactor) a `switch`/`if` chain with **more than ~5 branches**, a parser, a state machine, or anything that looks like "interpret this input." Otherwise skip it.
 
@@ -169,3 +169,7 @@ Tables are wrong when:
 - The branches have side effects the reader needs to see in reading order (e.g. a state teardown sequence).
 
 The Thompson heuristic: if the `switch` body is *shaped the same* across arms, it is data in disguise. If each arm is a different shape, it is genuinely control flow. Trust the shape.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

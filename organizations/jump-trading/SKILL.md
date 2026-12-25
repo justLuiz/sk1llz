@@ -4,7 +4,7 @@ description: "Expert playbook for FPGA-first electronic trading systems where wi
 tags: fpga, hft, low-latency, trading, hardware, networking, market-data, timestamping
 ---
 
-# Jump Trading FPGA HFT⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​‌‌​‌‌‌‌‍​​‌​​‌​‌‍‌‌‌‌​‌​‌‍​​‌‌‌‌‌​‍​​​​‌​​‌‍‌‌​‌‌‌‌‌⁠‍⁠
+# Jump Trading FPGA HFT
 
 ## Read Only What Matters
 
@@ -100,3 +100,7 @@ Jump-style principle: freeze only the part that must be deterministic at line ra
 - Clock discipline is explicit and measurable, with no confusion between host time and FPGA time.
 - The FPGA bitstream contains only stable, latency-critical logic.
 - The network path is chosen for worst-case tradable arrival time, not marketing bandwidth.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*

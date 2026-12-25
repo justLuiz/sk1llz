@@ -1,4 +1,4 @@
-# S2 Cell ID Internals, Tokens, and Cross-Library Gotchas⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍‌‌‌​‌​‌‌‍​​‌​‌‌‌‌‍‌‌​‌‌‌‌‌‍‌​‌​‌‌‌‌‍​​​​‌​‌​‍‌‌​​​​​​⁠‍⁠
+# S2 Cell ID Internals, Tokens, and Cross-Library Gotchas
 
 Read this only when you need to: (a) parse/construct cell IDs manually,
 (b) convert between tokens and IDs, (c) debug why your IDs don't match
@@ -166,3 +166,7 @@ Distance errors from treating WGS84 as spherical are ≤0.3% (the Earth's
 flattening is 1/298). Acceptable for almost all location-based services;
 unacceptable for geodetic survey, aviation, or anything measuring absolute
 distance to better than meters over tens of kilometers.
+
+---
+
+*Written for [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz), a modified copy of [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz). Apache-2.0.*

@@ -4,7 +4,7 @@ description: "Apply Ken Thompson's systems style to choices where simplicity is 
 tags: unix, regex, utf-8, plan9, go, systems, trust, concurrency
 ---
 
-# Thompson: Elegant Systems⁠‍⁠​‌​‌​​‌‌‍​‌​​‌​‌‌‍​​‌‌​​​‌‍​‌​​‌‌​​‍​​​​​​​‌‍‌​​‌‌​‌​‍‌​​​​​​​‍‌‌​​‌‌‌‌‍‌‌​​​‌​​‍‌‌‌‌‌‌​‌‍‌‌​‌​​​​‍​‌​‌‌‌‌‌‍​‌​​‌​‌‌‍​‌‌​‌​​‌‍‌‌​‌​‌‌​‍​‌​‌‌‌‌‌‍​​‌‌‌​‌​‍​​​​‌​‌‌‍‌​‌​​​‌‌‍​​‌​​​​​‍‌‌​‌​​‌​‍​​​​‌​​‌‍‌​‌‌‌​​​⁠‍⁠
+# Thompson: Elegant Systems
 
 Thompson simplicity is not "use fewer features." It is removing hidden states until you can predict behavior before running the program.
 
@@ -85,3 +85,7 @@ Thompson simplicity is not "use fewer features." It is removing hidden states un
 - Before Go concurrency changes, READ `references/go-concurrency-gotchas.md`.
 - Load `references/philosophy.md` only for historical context or prose. Do NOT load it for technical decisions.
 - Do NOT load all references up front. Pull only the one that matches the current failure mode.
+
+---
+
+*Based on [copyleftdev/sk1llz](https://github.com/copyleftdev/sk1llz), changed in [sammyjoyce/sk1llz](https://github.com/sammyjoyce/sk1llz). Apache-2.0.*
